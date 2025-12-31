@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Web Application | Prodigy Infotech</title>
+
+  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h2>Task - 02</h2>
+            <h1>Stopwatch Web Application</h1>
+            <p class="subtext">
+                Built using HTML, CSS & JavaScript with professional-grade structure and functionality.
+            </p>
+        </header>
+
+        <main class="stopwatch-card">
+            <div id="display" class="timer-display">00:00:00.000</div>
+
+            <div class="button-group">
+                <button id="startBtn" class="btn primary">Start</button>
+                <button id="pauseBtn" class="btn secondary" disabled>Pause</button>
+                <button id="lapBtn" class="btn" disabled>Lap</button>
+                <button id="resetBtn" class="btn danger" disabled>Reset</button>
+            </div>
+
+            <section class="laps-section">
+                <h3>Lap Times</h3>
+                <ul id="laps" class="laps-list"></ul>
+            </section>
+
+            <p class="keyboard-hint">
+                Keyboard: <b>Space</b> = Start/Pause, <b>L</b> = Lap, <b>R</b> = Reset
+            </p>
+        </main>
+
+        <footer class="footer">
+            © 2025 Prodigy Infotech — Stopwatch Web Application
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
